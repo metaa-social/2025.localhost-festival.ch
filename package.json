@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev:backend": "decap-server",
+    "dev:backend": "npx decap-server",
     "dev:frontend": "astro dev --host",
     "dev": "pm2 delete all && pm2 start ecosystem.config.cjs --no-daemon",
     "build": "astro build",
