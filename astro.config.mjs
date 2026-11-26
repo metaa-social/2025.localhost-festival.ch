@@ -5,7 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://localhost2025.metaa.ch",
+  site: "https://2025.localhost-festival.ch",
   image: {
     remotePatterns: [
       { hostname: "*.metaa.ch" },
